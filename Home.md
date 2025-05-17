@@ -2,7 +2,7 @@ Welcome to the WeissSchwarz wiki!
 
 下記からDL可能 
 
-https://www.dropbox.com/scl/fi/pr9px8jkjh8tkgr7m01uq/WeissSchwarz.zip?rlkey=9n4hamk0ocyizmi5i39dxcol1&st=yzqrgvrx&dl=0
+https://www.dropbox.com/scl/fi/i1czohrbsm867pqb6lez3/WeissSchwarz.zip?rlkey=vn96w7rio5jrc5ua9ra0hzu7a&st=5n32r818&dl=0
 
 
 
